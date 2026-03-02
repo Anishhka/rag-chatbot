@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+langchain==0.3.27
+langchain-community==0.3.31
+langchain-core==0.3.83
+langchain-mistralai==0.2.12
+langchain-chroma
+chromadb
+sentence-transformers
+pymupdf
+pdfplumber
+rank_bm25
+python-dotenv

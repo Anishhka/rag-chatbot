@@ -1,0 +1,136 @@
+[
+    {
+        "question": "What is the candidate's full name?",
+        "answer": "Anishka Singh",
+        "verdict": "PASS",
+        "reason": "The candidate's full name, \"Anishka Singh,\" is explicitly stated at the beginning of the provided Context.",
+        "latency": "11.77s"
+    },
+    {
+        "question": "What degree does Anishka hold?",
+        "answer": "Bachelor of Technology",
+        "verdict": "PASS",
+        "reason": "The Context explicitly states that Anishka Singh holds a \"Bachelor of Technology\" degree.",
+        "latency": "1.84s"
+    },
+    {
+        "question": "Which university did she attend for B.Tech?",
+        "answer": "Sushant University (formerly Ansal University), Gurugram",
+        "verdict": "PASS",
+        "reason": "The Answer is explicitly stated in the Context under the \"Education\" section.",
+        "latency": "2.26s"
+    },
+    {
+        "question": "What is her contact phone number?",
+        "answer": "+91-9873244968",
+        "verdict": "PASS",
+        "reason": "The provided phone number (+91-9873244968) is explicitly listed in the Context under Anishka Singh's contact information.",
+        "latency": "2.24s"
+    },
+    {
+        "question": "List her core programming skills.",
+        "answer": "The document does not specify this information.",
+        "verdict": "FAIL",
+        "reason": "The Answer incorrectly claims the document does not specify core programming skills, but the Context explicitly lists \"Python\" and \"SQL\" under \"Programming and Tools.\"",
+        "latency": "2.40s"
+    },
+    {
+        "question": "What was her role at Acmegrade and what did she build there?",
+        "answer": "**Role:** AI and ML Intern (Virtual Internship)\n\n**What she built:**\n\u2013 A Convolutional Neural Network (CNN) model for digit classification using the MNIST dataset.",
+        "verdict": "PASS",
+        "reason": "The Answer is fully supported by the Context, which explicitly states her role as a virtual intern at Acmegrade and her work on building a CNN model for digit classification using the MNIST dataset.",
+        "latency": "3.24s"
+    },
+    {
+        "question": "When did her Acmegrade internship take place?",
+        "answer": "Aug - Oct 2024",
+        "verdict": "PASS",
+        "reason": "The Context explicitly states that the Acmegrade internship took place from \"Aug - Oct 2024.\"",
+        "latency": "2.06s"
+    },
+    {
+        "question": "What deep learning frameworks did she use?",
+        "answer": "TensorFlow/Keras",
+        "verdict": "PASS",
+        "reason": "The Answer is explicitly supported by the Context, which mentions \"proficient in using deep learning frameworks such as TensorFlow/Keras.\"",
+        "latency": "2.44s"
+    },
+    {
+        "question": "What was her role at CoolBoots Media?",
+        "answer": "AI and ML Intern",
+        "verdict": "PASS",
+        "reason": "The Context explicitly states that the individual's role at CoolBoots Media was \"AI and ML Intern.\"",
+        "latency": "2.66s"
+    },
+    {
+        "question": "Does she have experience with Spring Framework and Kafka?",
+        "answer": "Yes. She set up a **Spring-based development environment** and integrated **Apache Kafka** for message queuing in the **Software Engineering Job Simulation (Sep 2025)**.",
+        "verdict": "PASS",
+        "reason": "The Answer is fully supported by the Context, which explicitly mentions setting up a Spring-based environment and integrating Apache Kafka for message queuing.",
+        "latency": "2.87s"
+    },
+    {
+        "question": "What libraries does she know for Data Analysis?",
+        "answer": "The document lists the following libraries for **Data Analysis**:\n\n- NumPy\n- Pandas\n- Matplotlib\n- Seaborn\n- Scikit-learn",
+        "verdict": "PASS",
+        "reason": "The Answer lists only libraries explicitly mentioned in the Context under the \"Libraries\" section, all of which are relevant to Data Analysis.",
+        "latency": "2.56s"
+    },
+    {
+        "question": "What project did she build for flight delay analysis?",
+        "answer": "**AI-powered flight delay prediction**\n\n- A predictive system built from the ground up to analyze and anticipate flight delays.\n- Used historical flight, weather, and air traffic data to train robust models.",
+        "verdict": "PASS",
+        "reason": "The Answer is fully supported by the \"Projects\" section of the Context, which describes the AI-powered flight delay prediction system in detail.",
+        "latency": "2.66s"
+    },
+    {
+        "question": "What is her career objective?",
+        "answer": "Motivated and detail-oriented Computer Science (AI/ML) student with strong skills in software testing, quality assurance, and AI/ML model development. Seeking opportunities to contribute to high-quality software solutions while leveraging AI/ML to optimize performance and decision-making.",
+        "verdict": "PASS",
+        "reason": "The Answer is fully supported by the \"Career Objective\" section of the provided Context.",
+        "latency": "2.77s"
+    },
+    {
+        "question": "Does she have any AWS certifications or coursework?",
+        "answer": "Yes, she has completed:\n**AWS Educate Introduction to Generative AI by Amazon Web Services \u2013 Aug 2024**",
+        "verdict": "PASS",
+        "reason": "The Answer is directly supported by the Context, which lists the \"AWS Educate Introduction to Generative AI by Amazon Web Services \u2013 Aug 2024\" certification.",
+        "latency": "2.56s"
+    },
+    {
+        "question": "What soft skills are listed in her resume?",
+        "answer": "- Communication\n- Teamwork\n- Problem-solving\n- Adaptability\n- Analytical Thinking\n- Research Skills",
+        "verdict": "PASS",
+        "reason": "The listed soft skills in the Answer are explicitly mentioned in the \"Soft Skills\" section of the Context.",
+        "latency": "2.16s"
+    },
+    {
+        "question": "What did she do in her JP Morgan Chase job simulation?",
+        "answer": "The document does not specify details about her **JP Morgan Chase and Co** experience beyond listing it under **Certifications**. No specific tasks or projects are mentioned.",
+        "verdict": "PASS",
+        "reason": "The Answer correctly states that the document only lists the JP Morgan Chase certification without providing details about tasks or projects.",
+        "latency": "3.11s"
+    },
+    {
+        "question": "Is she proficient in SQL?",
+        "answer": "Yes.",
+        "verdict": "PASS",
+        "reason": "The Context explicitly lists SQL as one of the candidate's proficiencies under \"Programming and Tools.\"",
+        "latency": "2.00s"
+    },
+    {
+        "question": "What certifications does she hold from Coursera?",
+        "answer": "- **ChatGPT Advanced Data Analysis by Vanderbilt University on Coursera \u2013 June 2024**",
+        "verdict": "PASS",
+        "reason": "The Answer is directly supported by the Context, which lists the \"ChatGPT Advanced Data Analysis by Vanderbilt University on Coursera \u2013 June 2024\" certification.",
+        "latency": "2.66s"
+    },
+    {
+        "question": "What tools does she use for Quality Assurance testing?",
+        "error": "Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\"}"
+    },
+    {
+        "question": "Does her resume mention any GitHub profile link?",
+        "error": "Error response 429 while fetching https://api.mistral.ai/v1/chat/completions: {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\"}"
+    }
+]
